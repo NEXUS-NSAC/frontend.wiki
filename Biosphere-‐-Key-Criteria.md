@@ -14,7 +14,7 @@ Biodiversity indices are essential tools for understanding the health of our eco
 - **Interconnectedness of Life**: Every species plays a role in its ecosystem. The decline of one species can create a domino effect, disrupting food chains and leading to further losses. The delicate interplay among human life, plant life, animal life, and ocean life illustrates the interconnected nature of our biosphere.
 
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D5612AQGfOPhPZnrmPw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1706038353596?e=2147483647&v=beta&t=51mpICDgEtohpAEmXimWaCYpcRRXyrKyqqc2ut5Pt8s" alt="Biodiversity Indices" width="500"/>
+  <img src="https://media.licdn.com/dms/image/v2/D5612AQGfOPhPZnrmPw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1706038353596?e=2147483647&v=beta&t=51mpICDgEtohpAEmXimWaCYpcRRXyrKyqqc2ut5Pt8s" alt="Biodiversity Indices" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -37,7 +37,7 @@ Biodiversity Hotspots: Forests are home to a rich variety of life. Their destruc
 
 Water Cycle Regulation: Forests play a critical role in regulating the water cycle. They absorb rainfall, reduce runoff, and maintain groundwater levels. Deforestation disrupts these processes, leading to soil erosion, altered water availability, and increased flooding risks.
 
-<p align="center"> <img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2017/09/global_biomass_for_2010/17160326-2-eng-GB/Global_biomass_for_2010_pillars.png" alt="Forest Cover" width="600"/> </p>
+<p align="center"> <img src="https://cdn.discordapp.com/attachments/1291999502949158925/1292119728059584638/forest-area-as-share-of-land-area.png?ex=670293c5&is=67014245&hm=aba97a821a230592be683ff7b04f831b3770821053e93f4bafbd306c4c390e8e&" alt="Forest Cover" width="400"/> </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
 
