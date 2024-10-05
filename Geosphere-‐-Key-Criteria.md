@@ -27,7 +27,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
   <img src="https://cdn.shopify.com/s/files/1/0744/7639/files/solar-radiation-absorbed-2.jpg?v=1591061152" alt="Solar Radiation Absorption" width="400"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Atmospheric Temperature: The amount of solar radiation absorbed by Earth’s surface (instead of reflected back) drives the planet's heat balance. Reduced snow/ice cover increases absorption, accelerating warming.
 * Snow Cover Duration: Snow has a high albedo (reflectivity), meaning it reflects much of the sunlight it receives. Reduced snow cover lowers this reflectivity, causing more solar absorption, and further warming.
@@ -62,7 +62,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
   <img src="https://www.nrcs.usda.gov/wps/PA_NRCSConsumption/download?cid=nrcseprd1434375&ext=pdf" alt="Soil Composition" width="400"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Precipitation: Excessive rainfall can erode soil, stripping away nutrients and reducing fertility, while droughts can cause soil degradation and desertification.
 * Forest Cover: Deforestation leads to soil degradation by removing protective tree cover, which increases erosion and depletes soil nutrients.
@@ -97,7 +97,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
   <img src="https://www.barryswildlife.org/wp-content/uploads/2018/04/Erosion.png" alt="Erosion Rates" width="400"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Precipitation: Intense rainfall can accelerate soil erosion, especially on deforested or degraded land.
 * Forest Cover: Forests act as natural barriers to erosion. Loss of forest cover increases erosion rates, particularly in hilly or mountainous regions.
