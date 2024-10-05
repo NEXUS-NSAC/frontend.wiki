@@ -51,19 +51,19 @@ Beyond the overarching themes, our project delves into specific environmental in
 - **[Disasters](#)**: Natural and human-made disasters shape ecosystems and human communities, highlighting the urgent need for resilience and adaptation.
 - **[Biodiversity Indices](#)**: These indices measure the health of ecosystems by tracking species diversity and population, essential for assessing the broader impacts of environmental change.
 
+<p align="center">
+  <img src="https://www.eurokidsindia.com/blog/wp-content/uploads/2023/05/blog-04.jpg" alt="Earth" width="400"/>
+</p>
+
 ---
 
-### 🌍 **Impact on Life on Earth** 🌍
+### 👦🏻 **Impact on Life on Earth** 👧🏻
 
 Each of these environmental indicators affects **human life**, **animal life**, **trees**, and **ocean ecosystems** in profound ways. As atmospheric temperatures rise, we see more frequent natural disasters, disruptions to agriculture, and changes in biodiversity. The melting of glaciers and shifts in precipitation patterns disrupt water supplies for both humans and wildlife. The loss of forest cover impacts biodiversity, leading to species loss and the breakdown of critical ecosystems that support life on Earth.
 
 Understanding these criteria allows us to predict how Earth’s changing systems will influence the world around us—and to take proactive steps toward building a sustainable future.
 
 The Earth is a system of systems, and every action we take matters. 🌱
-
----
-
-### 🌍 **Take Action!** 🌍
 
 This is just the beginning. Dive deeper with us to explore how Earth’s systems are more connected than we can imagine, and how understanding those connections is key to building a sustainable future!
 
