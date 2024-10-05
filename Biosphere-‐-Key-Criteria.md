@@ -14,7 +14,7 @@ Biodiversity indices are essential tools for understanding the health of our eco
 - **Interconnectedness of Life**: Every species plays a role in its ecosystem. The decline of one species can create a domino effect, disrupting food chains and leading to further losses. The delicate interplay among human life, plant life, animal life, and ocean life illustrates the interconnected nature of our biosphere.
 
 <p align="center">
-  <img src="https://cdn.britannica.com/39/130939-050-F8F79DB3/Diversity-indices-sample-study-ecosystem-biodiversity.jpg" alt="Biodiversity Indices" width="600"/>
+  <img src="https://media.licdn.com/dms/image/v2/D5612AQGfOPhPZnrmPw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1706038353596?e=2147483647&v=beta&t=51mpICDgEtohpAEmXimWaCYpcRRXyrKyqqc2ut5Pt8s" alt="Biodiversity Indices" width="500"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -34,7 +34,7 @@ Biodiversity Hotspots: Forests are home to a rich variety of life. Their destruc
 
 Water Cycle Regulation: Forests play a critical role in regulating the water cycle. They absorb rainfall, reduce runoff, and maintain groundwater levels. Deforestation disrupts these processes, leading to soil erosion, altered water availability, and increased flooding risks.
 
-<p align="center"> <img src="https://www.nature.com/scitable/content/ne0000/ne0000/ne0000/ne0000/28257278_Figure1.jpg" alt="Forest Cover" width="600"/> </p>
+<p align="center"> <img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/images/2017/09/global_biomass_for_2010/17160326-2-eng-GB/Global_biomass_for_2010_pillars.png" alt="Forest Cover" width="600"/> </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
 
@@ -61,7 +61,7 @@ The way we produce and consume energy has profound implications for the biospher
 - **Empowering Communities**: Embracing sustainable energy solutions empowers local communities, fostering economic resilience while protecting natural resources. When communities adopt energy-efficient practices, they contribute to a healthier biosphere, ensuring that both people and nature can thrive.
 
 <p align="center">
-  <img src="https://www.energy.gov/sites/default/files/styles/borealis_image/public/2022-10/7_Retweet_SustainableEnergy_1.png" alt="Sustainable Energy" width="600"/>
+  <img src="https://assets.ourworldindata.org/grapher/exports/per-capita-energy-consumption-from-solar-and-wind.svg" alt="Sustainable Energy" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -85,7 +85,7 @@ Natural disasters—be they hurricanes, wildfires, floods, or earthquakes—serv
 - **Ecological Restoration**: While disasters are devastating, they can also trigger ecological recovery processes. In the wake of destruction, ecosystems may undergo regeneration, offering opportunities for new species to flourish and for communities to adopt sustainable practices in rebuilding efforts.
 
 <p align="center">
-  <img src="https://www.nationalgeographic.com/content/dam/ngdotcom/rights-exempt/2021/05/wildfires-disaster-reporters/wildfires-disaster-reporters-2.jpg" alt="Natural Disasters" width="600"/>
+  <img src="https://assets.ourworldindata.org/grapher/exports/death-rate-from-natural-disasters-gbd.svg" alt="Natural Disasters" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
