@@ -30,6 +30,9 @@ The **Sea Surface Temperature (SST)** is a critical factor in the health of our 
 * Plant Life: Coastal mangroves and other trees are impacted by rising SSTs, as warmer waters change salinity and nutrient availability, reducing tree health.
 * Ocean Life: SST increases cause widespread coral bleaching, damaging reefs that serve as nurseries for fish. Warmer waters reduce oxygen levels, stressing marine life and potentially leading to mass die-offs.
 
+NOAA National Centers for Environmental Information (NCEI)
+https://www.ncei.noaa.gov/
+
 ---
 
 ### 💧 **Water Quality Indicators (pH): The Essence of Life** 🌊
@@ -55,6 +58,9 @@ Water quality indicators, particularly **pH**, are vital for understanding the h
 * Animal Life: Acidified or polluted water bodies can harm wildlife, reducing reproductive success and causing species to abandon or perish in contaminated habitats.
 * Plant Life: Trees dependent on freshwater ecosystems may suffer from poor water quality, reducing their growth and altering nutrient uptake.
 * Ocean Life: Ocean acidification due to pH changes weakens the shells and skeletons of marine organisms like corals, mollusks, and some plankton, disrupting the entire marine food chain.
+
+EPA Water Quality Standards 
+https://www.epa.gov/wqs-tech
 
 ---
 
