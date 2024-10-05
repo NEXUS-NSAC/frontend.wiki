@@ -24,7 +24,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 - **Effect**: Higher temperatures from increased solar radiation can accelerate the weathering of rocks and minerals, releasing nutrients into the soil and influencing the chemical composition of the geosphere, vital for sustaining ecosystems.
 
 <p align="center">
-  <img src="https://cdn.shopify.com/s/files/1/0744/7639/files/solar-radiation-absorbed-2.jpg?v=1591061152" alt="Solar Radiation Absorption" width="400"/>
+  <img src="https://ugc.berkeley.edu/wp-content/uploads/2015/12/Absorption_Rays_UGC.jpg" alt="Solar Radiation Absorption" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -59,7 +59,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 - **Effect**: Human activities, such as deforestation and industrial agriculture, impact soil composition and quality. Sustainable land management practices are essential to preserve soil health, ensuring the geosphere continues to support life.
 
 <p align="center">
-  <img src="https://www.nrcs.usda.gov/wps/PA_NRCSConsumption/download?cid=nrcseprd1434375&ext=pdf" alt="Soil Composition" width="400"/>
+  <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgdARUgPpezQdRt2rJM3E2JyIVTrkj9uTuwIasjvBT-skE2GljQPfp9b_zHfYHCs4KIWzgu1drai0YU6U0smuUHTMaZV_ElkL0aYpHyG5-Mvl7o5f3DQwOr-nbyU3_kotB2dFgLmXAsPTs/s1600/soil+form.jpg" width="600"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -94,7 +94,7 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 - **Effect**: Activities such as deforestation, overgrazing, and poor agricultural practices can accelerate erosion rates. Sustainable land use practices are vital to minimizing erosion, protecting the geosphere, and preserving the balance of ecosystems.
 
 <p align="center">
-  <img src="https://www.barryswildlife.org/wp-content/uploads/2018/04/Erosion.png" alt="Erosion Rates" width="400"/>
+  <img src="https://esdac.jrc.ec.europa.eu/public_path/u890/Official_Global_map_Borrelli_et_al_2017.png" alt="Erosion Rates" width="500"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
