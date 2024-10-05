@@ -23,6 +23,9 @@ Biodiversity indices are essential tools for understanding the health of our eco
 * Forest Cover: Loss of forest cover reduces biodiversity by destroying habitats and increasing species vulnerability to climate change.
 * Soil Composition and Quality: Healthy soils support diverse ecosystems. Degraded soils lead to habitat loss for numerous species, particularly plants and soil organisms.
 
+Global Biodiversity Information Facility 
+https://www.gbif.org/
+
 ---
 
 ### 🌲 Forest Cover: The Lungs of Our Planet 🍃
@@ -47,6 +50,8 @@ Water Cycle Regulation: Forests play a critical role in regulating the water cyc
 * Trees: Deforestation leads to a loss of biodiversity within plant species, disrupting ecosystems and altering climate regulation due to reduced carbon absorption.
 * Ocean Life: Deforestation impacts coastal ecosystems like mangroves, which protect marine life and serve as nurseries for fish. Sediment runoff from deforestation also degrades coastal water quality.
 
+FAO Global Forest Resources Assessment 
+https://www.fao.org/forest-resources-assessment/en/
 
 ---
 
@@ -71,6 +76,9 @@ The way we produce and consume energy has profound implications for the biospher
 * Sea Surface Temperature (SST): The burning of fossil fuels contributes to rising sea surface temperatures through increased atmospheric temperatures and greenhouse gases. Sustainable energy practices help stabilize ocean temperatures, supporting marine biodiversity.
 * Water Quality Indicators (pH): Energy waste often leads to water pollution from runoff and emissions, affecting water quality indicators like pH levels. Sustainable energy practices can reduce contamination, improving water quality in surrounding ecosystems.
 * Forest Cover: Unsustainable energy practices, such as deforestation for fuel, lead to loss of forest cover, exacerbating climate change. Adopting sustainable energy solutions helps protect forest ecosystems, promoting biodiversity.
+
+International Energy Agency (IEA) 
+https://www.iea.org/
 
 ---
 
@@ -97,6 +105,9 @@ Natural disasters—be they hurricanes, wildfires, floods, or earthquakes—serv
 * Soil Composition and Quality: Erosion from disasters can degrade soil quality and composition, leading to reduced agricultural productivity and impacting ecosystem health. Recovery efforts are crucial to restore soil health.
 * Erosion Rates: Disasters can significantly increase erosion rates, particularly in areas with vegetation loss. This can lead to sedimentation in water bodies, affecting water quality and aquatic habitats.
 * Glacier Mass Balance: Natural disasters in polar regions, such as earthquakes, can destabilize glaciers and accelerate melting, affecting sea levels and freshwater availability.
+
+EM-DAT (Emergency Events Database) 
+https://www.emdat.be/
 
 ---
 
