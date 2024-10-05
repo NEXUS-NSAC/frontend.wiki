@@ -2,10 +2,6 @@
 
 ### **A Journey into Understanding Our Interconnected Planet**
 
----
-
-### 🌟 **Introduction** 🌟
-
 <p align="center">
   <img src="https://englishpluspodcast.com/wp-content/uploads/2022/01/Science-and-Nature-Planet-Earth.jpg" alt="Earth" width="500"/>
 </p>
