@@ -65,12 +65,12 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
 
 ### How it affects the other key criteria 🤔
 
-Atmospheric Temperature: Rising temperatures reduce the duration of snow cover, shortening the period during which snow reflects solar radiation, leading to more solar absorption and further warming.
-Precipitation: Less snow precipitation and more rain can reduce the snow cover, altering local water cycles and affecting seasonal water availability for ecosystems and human consumption.
-Human Life: Shorter snow cover affects water supplies as snowmelt provides freshwater for agriculture and consumption. It also reduces winter sports tourism and increases risks of floods.
-Animal Life: Animals adapted to snowy environments, like caribou and arctic foxes, struggle with habitat loss. Shorter snow seasons affect food availability and predator-prey dynamics.
-Plant Life: Trees in alpine and polar regions rely on snow cover to protect them from cold winter winds and frost. Reduced snow cover exposes them to harsher conditions and disrupts growth cycles.
-Ocean Life: Reduced snow cover impacts polar marine ecosystems by altering freshwater input into oceans, which affects species that rely on ice for habitat or food.
+* Atmospheric Temperature: Rising temperatures reduce the duration of snow cover, shortening the period during which snow reflects solar radiation, leading to more solar absorption and further warming.
+* Precipitation: Less snow precipitation and more rain can reduce the snow cover, altering local water cycles and affecting seasonal water availability for ecosystems and human consumption.
+* Human Life: Shorter snow cover affects water supplies as snowmelt provides freshwater for agriculture and consumption. It also reduces winter sports tourism and increases risks of floods.
+* Animal Life: Animals adapted to snowy environments, like caribou and arctic foxes, struggle with habitat loss. Shorter snow seasons affect food availability and predator-prey dynamics.
+* Plant Life: Trees in alpine and polar regions rely on snow cover to protect them from cold winter winds and frost. Reduced snow cover exposes them to harsher conditions and disrupts growth cycles.
+* Ocean Life: Reduced snow cover impacts polar marine ecosystems by altering freshwater input into oceans, which affects species that rely on ice for habitat or food.
 
 ---
 
