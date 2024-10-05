@@ -30,7 +30,7 @@ Atmospheric temperature is a vital indicator of the health of our planet. It’s
 * Solar Radiation Absorption: Higher temperatures may also reduce snow and ice cover, exposing darker surfaces (e.g., land or water) that absorb more solar radiation, creating a feedback loop that exacerbates warming.
 * Human Life: Higher temperatures lead to heatwaves, increasing the risk of heat-related illnesses. It also affects agriculture, causing crop failures and food insecurity.
 * Animal Life: Wildlife habitats can become inhospitable due to extreme temperatures. Animals may be forced to migrate, potentially leading to extinction if they can't adapt quickly.
-* Plantation: Warmer temperatures stress plants, altering their growth patterns, flowering times, and increasing susceptibility to diseases and pests.
+* Plant Life: Warmer temperatures stress plants, altering their growth patterns, flowering times, and increasing susceptibility to diseases and pests.
 * Ocean Life: Rising ocean temperatures disrupt marine ecosystems, causing coral bleaching, altering fish migration patterns, and reducing biodiversity.
 
 ---
@@ -57,7 +57,7 @@ Global carbon emissions are a driving force behind climate change, significantly
 * Biodiversity Indices: Shifts in climate due to rising greenhouse gases can lead to habitat loss, species migration, and decreased biodiversity, particularly in sensitive ecosystems like coral reefs and polar regions.
 * Human Life: Increased greenhouse gases drive climate change, leading to more extreme weather events like storms and droughts. Air quality worsens, causing respiratory diseases.
 * Animal Life: Increased CO2 levels disrupt animal habitats by altering temperature, food availability, and water resources. Polar species are particularly vulnerable as ice melts.
-* Plantation: Higher CO2 can initially boost plant growth, but long-term changes in temperature and rainfall reduce tree health and increase the risk of wildfires and deforestation.
+* Plant Life: Higher CO2 can initially boost plant growth, but long-term changes in temperature and rainfall reduce tree health and increase the risk of wildfires and deforestation.
 * Ocean Life: Ocean acidification, caused by CO2 absorption, harms marine organisms with calcium carbonate shells (e.g., corals, mollusks), weakening ecosystems and food webs.
 
 
@@ -85,7 +85,7 @@ Precipitation is a fundamental component of the Earth's water cycle, influencing
 * Forest Cover: Excessive precipitation can result in flooding and soil erosion, damaging forest ecosystems, while droughts can lead to forest fires, further reducing forest cover.
 * Human Life: Changing precipitation patterns lead to more frequent floods and droughts. Water scarcity threatens agriculture, sanitation, and access to drinking water.
 * Animal Life: Altered rainfall disrupts water availability for animals. Droughts and floods can destroy habitats, reduce food sources, and increase mortality rates.
-* Plantation: Trees rely on consistent rainfall. Too much water leads to root rot and erosion, while too little causes drought stress, stunted growth, and increased mortality.
+* Plant Life: Trees rely on consistent rainfall. Too much water leads to root rot and erosion, while too little causes drought stress, stunted growth, and increased mortality.
 * Ocean Life: Altered freshwater inflows into oceans disrupt the salinity balance, affecting marine species' breeding grounds and food chains, particularly in estuaries and coastal areas.
 
 
