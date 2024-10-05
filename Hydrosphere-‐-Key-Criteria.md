@@ -18,7 +18,7 @@ The **Sea Surface Temperature (SST)** is a critical factor in the health of our 
   <img src="https://oceanservice.noaa.gov/facts/images/SSSgraphic2.jpg" alt="Sea Surface Temperature" width="600"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Atmospheric Temperature: SST rises as atmospheric temperatures increase, which can further amplify atmospheric warming through evaporation and heat transfer.
 * Greenhouse Gases: Warmer oceans absorb less CO2, which reduces the ocean’s role as a carbon sink, exacerbating the greenhouse effect and warming the atmosphere further.
@@ -46,7 +46,7 @@ Water quality indicators, particularly **pH**, are vital for understanding the h
   <img src="https://www.epa.gov/sites/default/files/2021-08/wq_graphic.jpg" alt="Water Quality Indicators" width="600"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Precipitation: Increased acidity in rain (acid rain) lowers pH levels in freshwater systems, impacting aquatic ecosystems.
 * Sea Surface Temperature: Warmer SSTs can reduce dissolved oxygen levels in water, affecting water quality and marine life. Additionally, ocean acidification due to higher CO2 levels reduces pH in seawater, affecting coral reefs and shellfish.
