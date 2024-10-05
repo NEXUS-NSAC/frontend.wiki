@@ -6,9 +6,9 @@
   <img src="https://c4.wallpaperflare.com/wallpaper/725/705/172/earth-from-space-4k-wallpaper-preview.jpg" alt="Earth" width="500"/>
 </p>
 
-The Earth is a vast, dynamic system where every element – from the air we breathe to the oceans that sustain life – is interconnected in an intricate dance. The health of our planet is shaped by complex interactions between the **atmosphere**, **hydrosphere**, **biosphere**, **geosphere**, and **cryosphere**. Every change in one of these systems sets off a ripple effect, influencing other systems in ways we are only beginning to fully understand.
+The Earth is a vast, dynamic system where every element – from the air we breathe to the oceans that sustain life is interconnected in an intricate dance. The health of our planet is shaped by complex interactions between the **atmosphere**, **hydrosphere**, **biosphere**, **geosphere**, and **cryosphere**. Every change in one of these systems sets off a ripple effect, influencing other systems in ways we are only beginning to fully understand.
 
-Through the lens of NASA's satellite data and cutting-edge science, this project reveals the deep connections between Earth’s systems and the challenges we face in preserving them. Explore how our actions today will shape the future of all life on Earth – human, animal, and plant alike.
+Through the lens of NASA's satellite data, this project reveals the deep connections between Earth’s systems and the challenges we face in preserving them. Explore how our actions today will shape the future of all life on Earth – human, animal, and plant alike.
 
 ---
 
@@ -57,7 +57,7 @@ Beyond the overarching themes, our project delves into specific environmental in
 
 Each of these environmental indicators affects **human life**, **animal life**, **trees**, and **ocean ecosystems** in profound ways. As atmospheric temperatures rise, we see more frequent natural disasters, disruptions to agriculture, and changes in biodiversity. The melting of glaciers and shifts in precipitation patterns disrupt water supplies for both humans and wildlife. The loss of forest cover impacts biodiversity, leading to species loss and the breakdown of critical ecosystems that support life on Earth.
 
-Understanding these criteria allows us to predict how Earth’s changing systems will influence the world around us—and to take proactive steps toward building a sustainable future.
+Understanding these criteria allows us to predict how Earth’s changing systems will influence the world around us and to take proactive steps toward building a sustainable future.
 
 The Earth is a system of systems, and every action we take matters. 🌱
 
