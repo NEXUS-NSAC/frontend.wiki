@@ -37,6 +37,10 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 * Plant Life: Changes in solar absorption influence plant growth and photosynthesis. Higher absorption can stress plants, while lower absorption due to clouds or pollution can reduce growth rates.
 * Ocean Life: Increased absorption of solar radiation by oceans contributes to warming waters, which disrupts marine ecosystems, especially coral reefs and temperature-sensitive species.
 
+NASA Earth Observatory 
+https://earthobservatory.nasa.gov/features/SORCE
+
+
 ---
 
 ### 🌾 **Soil Composition and Quality: The Lifeblood of Ecosystems** 🌱
@@ -72,6 +76,10 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 * Plant Life: Soil degradation directly affects tree health by reducing nutrient availability, causing stunted growth, increased susceptibility to disease, and limiting forest regeneration.
 * Ocean Life: Soil erosion from land degradation increases sediment runoff into oceans, degrading coastal ecosystems and coral reefs by smothering marine habitats and reducing water quality.
 
+-USDA Natural Resources Conservation Service
+https://www.nrcs.usda.gov/conservation-basics/natural-resource-concerns/soil
+https://www.nrcs.usda.gov/conservation-basics/conservation-by-state/north-dakota/soil-quality
+
 ---
 
 ### 🌊 **Erosion Rates: The Silent Eroder** 🌪️
@@ -106,6 +114,8 @@ The **geosphere** forms the solid foundation of our planet, encompassing the roc
 * Animal Life: Erosion destroys habitats, particularly for species reliant on stable soil, such as burrowing animals. It also reduces vegetation cover, which is critical for food and shelter.
 * Plant Life: Higher erosion rates expose tree roots and degrade soil structure, making it difficult for trees to establish and grow. Deforestation exacerbates erosion by removing the vegetation that stabilizes soil.
 * Ocean Life: Sediment runoff caused by erosion affects marine ecosystems by clouding waters, blocking sunlight, and disrupting the health of coral reefs and seagrass beds, which are essential for marine biodiversity.
+
+USGS National Cooperative Geologic Mapping Program https://www.usgs.gov/programs/national-cooperative-geologic-mapping-program
 
 ---
 
