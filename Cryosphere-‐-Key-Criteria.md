@@ -38,6 +38,9 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
 * Plant Life: Glacier melt affects downstream water supplies, which trees in alpine and nearby regions rely on for survival, particularly during dry seasons.
 * Ocean Life: Glacial melt contributes to rising sea levels and affects ocean currents. The influx of freshwater can disrupt marine life that depends on stable salinity levels.
 
+World Glacier Monitoring Service 
+https://wgms.ch/
+
 ---
 
 ### ☃️ **Snow Cover Duration: The Pulse of Winter** 🌨️
@@ -71,6 +74,10 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
 * Animal Life: Animals adapted to snowy environments, like caribou and arctic foxes, struggle with habitat loss. Shorter snow seasons affect food availability and predator-prey dynamics.
 * Plant Life: Trees in alpine and polar regions rely on snow cover to protect them from cold winter winds and frost. Reduced snow cover exposes them to harsher conditions and disrupts growth cycles.
 * Ocean Life: Reduced snow cover impacts polar marine ecosystems by altering freshwater input into oceans, which affects species that rely on ice for habitat or food.
+
+NOAA National Snow & Ice Data Center 
+https://nsidc.org/data/soac/snow-cover-duration
+
 
 ---
 
