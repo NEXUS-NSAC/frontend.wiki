@@ -8,6 +8,8 @@ Welcome to the heart of **Inter-Connected Earth**, where each theme we explore r
 
 The atmosphere is the planet’s shield, but it’s also its storyteller. Every molecule of air holds a clue to Earth’s changing climate. Rising **atmospheric temperatures**, increasing **greenhouse gases**, and shifting **air quality** all come together in a dramatic tale of cause and effect. These changes drive everything from turbulent **weather patterns** to the altered climates shaping ecosystems around the globe. As the heat rises and the skies change, the delicate balance of life on Earth is caught in the winds of transformation.
 
+https://cdn-academy.pressidium.com/academy/wp-content/uploads/2021/08/Earths-Atmosphere-with-logo-scaled.jpg
+
 ---
 
 ### 🌊 **Hydrosphere** 🌊
