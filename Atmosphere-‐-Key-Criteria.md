@@ -33,6 +33,15 @@ Atmospheric temperature is a vital indicator of the health of our planet. It’s
 * Plant Life: Warmer temperatures stress plants, altering their growth patterns, flowering times, and increasing susceptibility to diseases and pests.
 * Ocean Life: Rising ocean temperatures disrupt marine ecosystems, causing coral bleaching, altering fish migration patterns, and reducing biodiversity.
 
+NASA GHRC
+https://ghrc.nsstc.nasa.gov/home/measurements/temperature
+
+Climate Reanalyzer
+https://climatereanalyzer.org/clim/t2_daily/
+
+My NASA Data
+https://mynasadata.larc.nasa.gov/basic-page/air-temperatures
+
 ---
 
 ## 🌍 **Global Carbon Emission: The Carbon Dilemma** 🏭
@@ -48,6 +57,9 @@ Global carbon emissions are a driving force behind climate change, significantly
 <p align="center">
   <img src="https://transportgeography.org/wp-content/uploads/greenhouse_transport_sector.png" alt="Global Carbon Emission" width="600"/>
 </p>
+
+CO2.Earth
+https://www.co2.earth 
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
 
@@ -76,6 +88,9 @@ Precipitation is a fundamental component of the Earth's water cycle, influencing
 <p align="center">
   <img src="https://water.usgs.gov/edu/images/precipitation.jpg" alt="Precipitation" width="600"/>
 </p>
+
+NOAA Climate.gov
+https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
 
