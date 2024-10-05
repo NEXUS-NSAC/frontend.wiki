@@ -26,6 +26,10 @@ Inter-Connected Earth revolves around several critical environmental themes that
 4. **[Geosphere](#)**: Understand the shifting land beneath our feet, with insights into soil composition, erosion rates, and how human interventions impact the land.
 5. **[Cryosphere](#)**: Witness the dramatic changes in the world’s frozen regions, including glacier melt and snow cover, and their broader implications for sea levels and freshwater supplies.
 
+<p align="center">
+  <img src="https://earthhow.com/wp-content/uploads/2019/10/earth_system_diagram-850x477.jpg" alt="Earth" width="600"/>
+</p>
+
 ---
 
 ### 🌍 **Additional Criteria** 🌍
@@ -64,4 +68,3 @@ The Earth is a system of systems, and every action we take matters. 🌱
 This is just the beginning. Dive deeper with us to explore how Earth’s systems are more connected than we can imagine, and how understanding those connections is key to building a sustainable future!
 
 Let’s make **science immersive**, **data insightful**, and **action possible**!
-```
