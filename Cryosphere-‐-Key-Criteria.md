@@ -24,7 +24,7 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
 - **Effect**: Glaciers hold immense cultural value for many indigenous communities. Changes in glacier mass balance can impact traditional lifestyles, altering the landscapes that have shaped their heritage for generations.
 
 <p align="center">
-  <img src="https://glaciers.research.purdue.edu/Images/presentationPhotos/finnish-glaciers_002.jpg" alt="Glacier Mass Balance" width="400"/>
+  <img src="https://farm5.staticflickr.com/4873/31758563687_348a544111_o.jpg" alt="Glacier Mass Balance" width="600"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -60,7 +60,7 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
 - **Effect**: Snow cover plays a crucial role in regulating the Earth’s energy balance. Changes in its duration affect the planet's temperature and contribute to the overall dynamics of climate change, amplifying feedback mechanisms that can lead to more extreme weather patterns.
 
 <p align="center">
-  <img src="https://www.livescience.com/images/i/000/024/635/original/snow-cover-satellite.jpg" alt="Snow Cover Duration" width="400"/>
+  <img src="https://essd.copernicus.org/articles/15/2577/2023/essd-15-2577-2023-f09-web.png" alt="Snow Cover Duration" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
