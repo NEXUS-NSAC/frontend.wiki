@@ -32,6 +32,10 @@ The oceans are the lifeblood of our planet, constantly moving, breathing, and sh
 
 Within the **biosphere**, life flourishes—or falters. This is the domain of forests, animals, and plants—**biodiversity** in all its forms. But today, human actions are tipping the scales. **Forest cover** is shrinking, habitats are being fragmented, and ecosystems are under pressure. As we lose biodiversity, we also lose vital ecosystem services that stabilize the climate, enrich soils, and purify air and water. The **balance** is delicate, and with every tree felled, every species lost, we move closer to an ecological tipping point that threatens not just the natural world, but humanity itself. In the biosphere, every thread of life is connected.
 
+<p align="center">
+  <img src="https://cdn1.byjus.com/wp-content/uploads/2021/04/Biosphere-700x387.png" alt="Earth" width="400"/>
+</p>
+
 ---
 
 ### 🪨 **Geosphere** 🪨
