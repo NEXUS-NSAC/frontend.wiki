@@ -32,7 +32,7 @@ Inter-Connected Earth revolves around several critical environmental themes that
 
 ---
 
-### 🌍 **Additional Criteria** 🌍
+### 🌍 **Key Criteria** 🌍
 
 Beyond the overarching themes, our project delves into specific environmental indicators that are critical for assessing the health of our planet’s interconnected systems. Each criterion is a window into how Earth’s environment is changing and how that change will impact life as we know it:
 
