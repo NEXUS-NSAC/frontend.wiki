@@ -14,17 +14,6 @@ Our project tackles critical areas such as climate change, biodiversity, energy 
 
 ---
 
-### 🔍 **What You'll Discover** 🔍
-
-Through this project, you will:
-
-- **Explore**: Navigate through interactive visuals that show how changes in one Earth system affect others.
-- **Learn**: Understand critical topics such as greenhouse gases, atmospheric temperature, biodiversity, and how they relate to Earth’s systems.
-- **Engage**: Dive into cause-and-effect scenarios that showcase real-world data from NASA’s satellite missions.
-- **Act**: Gain insights and the steps humanity can take to protect our interconnected systems.
-
----
-
 ### 🚀 **Key Themes** 🚀
 
 Our project is centered around several critical environmental themes:
