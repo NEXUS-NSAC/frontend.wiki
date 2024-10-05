@@ -33,7 +33,7 @@ The oceans are the lifeblood of our planet, constantly moving, breathing, and sh
 Within the **biosphere**, life flourishes—or falters. This is the domain of forests, animals, and plants—**biodiversity** in all its forms. But today, human actions are tipping the scales. **Forest cover** is shrinking, habitats are being fragmented, and ecosystems are under pressure. As we lose biodiversity, we also lose vital ecosystem services that stabilize the climate, enrich soils, and purify air and water. The **balance** is delicate, and with every tree felled, every species lost, we move closer to an ecological tipping point that threatens not just the natural world, but humanity itself. In the biosphere, every thread of life is connected.
 
 <p align="center">
-  <img src="https://cdn1.byjus.com/wp-content/uploads/2021/04/Biosphere-700x387.png" alt="Earth" width="400"/>
+  <img src="https://cdn1.byjus.com/wp-content/uploads/2021/04/Biosphere-700x387.png" alt="Earth" width="500"/>
 </p>
 
 ---
@@ -42,11 +42,19 @@ Within the **biosphere**, life flourishes—or falters. This is the domain of fo
 
 Beneath our feet, the **geosphere** tells the story of time. This is Earth’s foundation—**soil composition**, rock formations, **erosion rates**—shaped by millions of years of natural processes and, more recently, by human hands. Land degradation, driven by **erosion** and mismanagement, is altering landscapes at an unprecedented pace. Healthy soils feed forests, sustain agriculture, and store carbon, but when they are disrupted, the consequences can be felt far beyond the surface. How we manage and protect the geosphere determines the future stability of our ecosystems.
 
+<p align="center">
+  <img src="https://eschooltoday.com/learn/wp-content/uploads/2020/04/the-rock-cycle-in-the-geosphere.jpg" alt="Earth" width="400"/>
+</p>
+
 ---
 
 ### ❄️ **Cryosphere** ❄️
 
 Far away from the hustle of everyday life, the **cryosphere** is quietly, but steadily, transforming. These frozen realms—**glaciers**, polar ice caps, **snow cover**—are vital to regulating the Earth’s temperature. But as global warming accelerates, we’re seeing **glacier melt** at alarming rates, shrinking snow seasons, and rising sea levels. The cryosphere’s fate is intertwined with water resources, coastal communities, and global weather patterns. Its transformation will reshape coastlines, flood cities, and change life as we know it. In these icy domains, the urgency of climate change is written in every melting glacier.
+
+<p align="center">
+  <img src="https://d2jx2rerrg6sh3.cloudfront.net/images/Article_Images/ImageForArticle_23560_16757682326238176.jpg" alt="Earth" width="600"/>
+</p>
 
 ---
 
