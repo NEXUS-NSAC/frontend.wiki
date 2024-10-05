@@ -37,7 +37,7 @@ Our project is centered around several critical environmental themes:
 
 ---
 
-### 🌍 Additional Criteria We Use 🌍
+### 🌍 Additional Criteria 🌍
 
 Alongside the key themes, our project also delves into specific factors that influence Earth’s interconnected systems. These criteria are crucial for understanding how various Earth systems and lifeforms are impacted by environmental changes:
 
