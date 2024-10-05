@@ -3,7 +3,8 @@
 ### **A Journey into Understanding Our Interconnected Planet**
 
 <p align="center">
-  <img src="https://englishpluspodcast.com/wp-content/uploads/2022/01/Science-and-Nature-Planet-Earth.jpg" alt="Earth" width="500"/>
+</br>
+  <img src="https://pngimg.com/uploads/earth/earth_PNG5.png" alt="Earth" width="300"/>
 </p>
 
 The Earth is a vast, dynamic system where every element – from the air we breathe to the oceans that sustain life – is interconnected in an intricate dance. The health of our planet is shaped by complex interactions between the **atmosphere**, **hydrosphere**, **biosphere**, **geosphere**, and **cryosphere**. Every change in one of these systems sets off a ripple effect, influencing other systems in ways we are only beginning to fully understand.
