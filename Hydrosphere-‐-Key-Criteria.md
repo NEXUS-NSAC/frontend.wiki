@@ -15,7 +15,7 @@ The **Sea Surface Temperature (SST)** is a critical factor in the health of our 
 - **Ocean Currents**: SST affects ocean currents, which in turn regulate heat distribution across the planet. Changes in SST can alter current patterns, impacting weather systems far from the ocean, resulting in unexpected climate consequences and further disrupting ecosystems both marine and terrestrial.
 
 <p align="center">
-  <img src="https://oceanservice.noaa.gov/facts/images/SSSgraphic2.jpg" alt="Sea Surface Temperature" width="600"/>
+  <img src="https://i0.wp.com/dimitrisservis.com/marinestartups/wp-content/uploads/2021/01/Image_01B-08-f967d8e2.png?ssl=1" alt="Sea Surface Temperature" width="500"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
@@ -43,7 +43,7 @@ Water quality indicators, particularly **pH**, are vital for understanding the h
 - **Impact on Human Activities**: Water quality is essential not only for aquatic organisms but also for human communities relying on these water sources for drinking, agriculture, and recreation. Acidic waters can corrode infrastructure, leading to increased maintenance costs and health concerns for communities dependent on clean water. 
 
 <p align="center">
-  <img src="https://www.epa.gov/sites/default/files/2021-08/wq_graphic.jpg" alt="Water Quality Indicators" width="600"/>
+  <img src="https://globalwaterforum.org/wp-content/uploads/2014/12/Untitled.png" alt="Water Quality Indicators" width="500"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
