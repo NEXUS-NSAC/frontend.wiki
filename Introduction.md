@@ -33,7 +33,7 @@ Inter-Connected Earth revolves around several critical environmental themes that
 Beyond the overarching themes, our project delves into specific environmental indicators that are critical for assessing the health of our planet’s interconnected systems. Each criterion is a window into how Earth’s environment is changing and how that change will impact life as we know it:
 
 - **[Atmospheric Temperature](#)**: The key driver of climate patterns and extreme weather, affecting everything from precipitation to storm intensity.
-- **[Greenhouse Gases (CO2, CO, CH4)](#)**: As the main contributors to global warming, these gases play a critical role in accelerating climate change and altering ecosystems.
+- **[Global Carbon Emmission](#)**: As the main contributors to global warming, these gases play a critical role in accelerating climate change and altering ecosystems.
 - **[Precipitation](#)**: Vital for the water cycle, precipitation patterns influence agricultural productivity, freshwater availability, and the health of ecosystems.
 - **[Sea Surface Temperature (SST)](#)**: Rising SST affects marine biodiversity, weather patterns, and even coastal communities, making it a key indicator of ocean health.
 - **[Water Quality Indicators (pH)](#)**: The balance of pH in water bodies reveals the health of aquatic ecosystems, impacting both wildlife and human communities reliant on these waters.
