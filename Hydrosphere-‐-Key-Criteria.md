@@ -15,7 +15,7 @@ The **Sea Surface Temperature (SST)** is a critical factor in the health of our 
 - **Ocean Currents**: SST affects ocean currents, which in turn regulate heat distribution across the planet. Changes in SST can alter current patterns, impacting weather systems far from the ocean, resulting in unexpected climate consequences and further disrupting ecosystems both marine and terrestrial.
 
 <p align="center">
-  <img src="https://i0.wp.com/dimitrisservis.com/marinestartups/wp-content/uploads/2021/01/Image_01B-08-f967d8e2.png?ssl=1" alt="Sea Surface Temperature" width="500"/>
+  <img src="https://i0.wp.com/dimitrisservis.com/marinestartups/wp-content/uploads/2021/01/Image_01B-08-f967d8e2.png?ssl=1" alt="Sea Surface Temperature" width="400"/>
 </p>
 
 ### Interconnections and Relationships With Other Environmental Criteria 🤔
