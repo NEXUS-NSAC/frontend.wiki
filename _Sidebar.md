@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/Introduction)
+* [Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/Home)
 * [Earth's Spheres](https://github.com/NEXUS-NSAC/frontend/wiki/Earth's-Spheres)
 * [Atmosphere ‐ Key Criteria](https://github.com/NEXUS-NSAC/frontend/wiki/Atmosphere-%E2%80%90-Key-Criteria)
 > * [🌡️ Atmospheric Temperature: The Heat of Change 🔥](https://github.com/NEXUS-NSAC/frontend/wiki/Atmosphere-%E2%80%90-Key-Criteria#%EF%B8%8F-atmospheric-temperature-the-heat-of-change-)
