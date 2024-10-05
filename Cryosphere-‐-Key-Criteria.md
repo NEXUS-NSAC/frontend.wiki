@@ -27,7 +27,7 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
   <img src="https://glaciers.research.purdue.edu/Images/presentationPhotos/finnish-glaciers_002.jpg" alt="Glacier Mass Balance" width="400"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Atmospheric Temperature: Warmer air temperatures increase glacial melt rates, leading to a negative glacier mass balance (more ice is lost than gained).
 * Sea Surface Temperature: Warmer oceans further accelerate glacial melting, particularly for glaciers that terminate in the sea.
@@ -63,7 +63,7 @@ The cryosphere—home to our planet’s frozen realms—is not just a collection
   <img src="https://www.livescience.com/images/i/000/024/635/original/snow-cover-satellite.jpg" alt="Snow Cover Duration" width="400"/>
 </p>
 
-### How it affects the other key criteria 🤔
+### Interconnections and Relationships With Other Environmental Criteria 🤔
 
 * Atmospheric Temperature: Rising temperatures reduce the duration of snow cover, shortening the period during which snow reflects solar radiation, leading to more solar absorption and further warming.
 * Precipitation: Less snow precipitation and more rain can reduce the snow cover, altering local water cycles and affecting seasonal water availability for ecosystems and human consumption.
