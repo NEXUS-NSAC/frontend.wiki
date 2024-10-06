@@ -49,9 +49,9 @@ With these tools, you have complete control over how you explore Earth’s vital
 
 ***
 
-![image](https://github.com/user-attachments/assets/b32cb50d-dbe2-419e-b2fd-14fe77f02271)
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b32cb50d-dbe2-419e-b2fd-14fe77f02271" alt="Image 2" width="500"/>
 </p>
+
+
 
