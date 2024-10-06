@@ -1,4 +1,4 @@
-# 🌍 **Our Inter-Connected Earth** 🌿
+# 🌍 **Imagine Our Inter-Connected Earth** 🌿
 
 ### **A Journey into Understanding Our Interconnected Planet**
 
