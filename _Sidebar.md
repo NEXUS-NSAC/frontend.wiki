@@ -1,5 +1,5 @@
-* [Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/Home)
-* [End](https://github.com/NEXUS-NSAC/frontend/wiki/End)
+* [Challenge Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/Home)
+* [Project Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/End)
 * [NEXUS 1.0](https://github.com/NEXUS-NSAC/frontend/wiki/NEXUS-1.0)
 * [Earth's Spheres](https://github.com/NEXUS-NSAC/frontend/wiki/Earth's-Spheres)
 * [Atmosphere ‐ Key Criteria](https://github.com/NEXUS-NSAC/frontend/wiki/Atmosphere-%E2%80%90-Key-Criteria)
