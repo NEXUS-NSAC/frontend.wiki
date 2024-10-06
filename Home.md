@@ -48,7 +48,7 @@ Beyond the overarching themes, our project delves into specific environmental in
 - **[Biodiversity Indices](https://github.com/NEXUS-NSAC/frontend/wiki/Biosphere-%E2%80%90-Key-Criteria#-biodiversity-indices-measuring-lifes-richness-)**: These indices measure the health of ecosystems by tracking species diversity and population, essential for assessing the broader impacts of environmental change.
 
 <p align="center">
-  <img src="https://www.eurokidsindia.com/blog/wp-content/uploads/2023/05/blog-04.jpg" alt="Earth" width="500"/>
+  <img src="https://www.eurokidsindia.com/blog/wp-content/uploads/2023/05/blog-04.jpg" alt="Earth" width="400"/>
 </p>
 
 ---
