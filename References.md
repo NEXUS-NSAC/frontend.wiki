@@ -12,7 +12,6 @@
 * Guns, M., & Vanacker, V. (2013). Forest cover change trajectories and their impact on landslide occurrence in the tropical Andes. Environmental Earth Sciences, 70(7), 2941–2952. https://doi.org/10.1007/s12665-013-2352-9
 * Ice, G. G., Neary, D. G., & Adams, P. W. (2004). Effects of wildfire on soils and watershed processes. Journal of Forestry, 102(6), 16–20. https://doi.org/10.1093/jof/102.6.16
 * Jamaliah, M. M., & Powell, R. B. (2018). Ecotourism resilience to climate change in Dana Biosphere Reserve, Jordan. Journal of Sustainable Tourism, 26(4), 519–536. https://doi.org/10.1080/09669582.2017.1360893
-* Kumar, P., Tokas, J., Kumar, N., Lal, M., Singal, H., & Praveen Kumar, C. (2018). Climate change consequences and its impact on agriculture and food security. ~ 124 ~ International Journal of Chemical Studies, 6(6), 124–133.
 *  Lal, R. (2016). Global food security and nexus thinking. Journal of Soil and Water Conservation, 71(4), 85A-90A. https://doi.org/10.2489/jswc.71.4.85A
 *  Lassiter, A. (2021). Rising seas, changing salt lines, and drinking water salinization. In Current Opinion in Environmental Sustainability (Vol. 50, pp. 208–214). Elsevier B.V. https://doi.org/10.1016/j.cosust.2021.04.009
 *  Ledley, T. S., Sundquist, E. T., Schwartz, S. E., Hall, D. K., Fellows, J. D., & Killeen, T. L. (1999). Climate change and greenhouse gases. Eos, 80(39). https://doi.org/10.1029/99EO00325
@@ -40,21 +39,21 @@
 
 ## For Data Sets
 
-* Active Fires - https://www.earthdata.nasa.gov/learn/find-data/near-real-time/firms/active-fire-data  
-* Global Biosphere - https://svs.gsfc.nasa.gov/5075  
-* Forest Area - https://ourworldindata.org/explorers/ipcc-scenarios?Metric=Land+cover&Region=Global&Sub-metric=Forest+area  
-* Precipitation - https://ourworldindata.org/grapher/global-precipitation-anomaly  
+* Active Fires - https://www.earthdata.nasa.gov/learn/find-data/near-real-time/firms/active-fire-data
+* Global Biosphere - https://svs.gsfc.nasa.gov/5075
+* Forest Area - https://ourworldindata.org/explorers/ipcc-scenarios?Metric=Land+cover&Region=Global&Sub-metric=Forest+area
+* Precipitation - https://ourworldindata.org/grapher/global-precipitation-anomaly
 * Sea Surface Temperature - https://svs.gsfc.nasa.gov/5101/
-                            https://ourworldindata.org/grapher/sea-surface-temperature-anomaly  
-* Seasonal Global Precipitation - https://svs.gsfc.nasa.gov/4897/  
-* Carbon Monoxide (CO)	- https://svs.gsfc.nasa.gov/5153/  
-* Glacier Mass Balance - https://wgms.ch/data_databaseversions/ 
-                         https://ourworldindata.org/grapher/ice-sheet-mass-balance  
+                            https://ourworldindata.org/grapher/sea-surface-temperature-anomaly
+* Seasonal Global Precipitation - https://svs.gsfc.nasa.gov/4897/
+* Carbon Monoxide (CO)	- https://svs.gsfc.nasa.gov/5153/
+* Glacier Mass Balance - https://wgms.ch/data_databaseversions/
+                         https://ourworldindata.org/grapher/ice-sheet-mass-balance
 * Agriculture - https://earth.gov/stories/agriculture
 * Water Quality - https://www.kaggle.com/datasets/adityakadiwal/water-potability
 * Air Quality - https://www.kaggle.com/datasets/nelgiriyewithana/global-weather-repository
-* Biodiversity - https://ourworldindata.org/biodiversity  
-* Disasters - https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp-cmip6  
+* Biodiversity - https://ourworldindata.org/biodiversity
+* Disasters - https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp-cmip6
 > * Extreme Heat Data - https://www.earthdata.nasa.gov/learn/pathfinders/disasters/extreme-heat-data-pathfinder
 > * Tropical Cyclones Data - https://www.earthdata.nasa.gov/learn/pathfinders/disasters/cyclones-data-pathfinder
                            https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp-cmip6  
@@ -64,21 +63,22 @@
 > * Storm - https://catalog.data.gov/dataset/ncdc-storm-events-database2
 > * Wildfires - https://earth.gov/stories/wildfires
 * Energy Waste - https://catalog.data.gov/dataset/energy-usage-2010
-* Global Primary Energy Consumption - https://ourworldindata.org/grapher/global-primary-energy  
+* Global Primary Energy Consumption - https://ourworldindata.org/grapher/global-primary-energy
 * Sustainable Energy - https://earth.gov/stories/energy
 * Greenhouse Gasses - https://earth.gov/stories/greenhouse_gases
 * Sea level rising - https://earth.gov/stories/sea_level_rise
-* Water resources - https://earth.gov/stories/water_resources * https://ourworldindata.org/grapher/water-bodies-good-water-quality  
+* Water resources - https://earth.gov/stories/water_resources 
+                    https://ourworldindata.org/grapher/water-bodies-good-water-quality
 * Atmospheric Temperature - https://www.kaggle.com/datasets/giabchnguyn/average-temperature-from-1900-to-2023  
-* Solar Radiation Absorption - https://search.earthdata.nasa.gov/search/granules?p=C1239966859-GES_DISC&pg[0][v]=f&pg[0][gsk]=-start_date&tl=1728129726!3!!&fst0=Sun-Earth+Interactions  
-* Global Carbon Emission - https://carbonmonitor.org/  
-* Soil Lifespan - https://ourworldindata.org/grapher/soil-lifespans  
+* Solar Radiation Absorption - https://search.earthdata.nasa.gov/search/granules?p=C1239966859-GES_DISC&pg[0][v]=f&pg[0][gsk]=-start_date&tl=1728129726!3!!&fst0=Sun-Earth+Interactions
+* Global Carbon Emission - https://carbonmonitor.org/
+* Soil Lifespan - https://ourworldindata.org/grapher/soil-lifespans
 
 ## EO Dashboard
-* Atmosphere - https://eodashboard.org/atmosphere  
-* Agri - https://eodashboard.org/agriculture  
-* Biomass - https://eodashboard.org/biomass  
-* Cryosphere (ice) - https://eodashboard.org/cryosphere  
+* Atmosphere - https://eodashboard.org/atmosphere
+* Agriculture - https://eodashboard.org/agriculture
+* Biomass - https://eodashboard.org/biomass
+* Cryosphere (ice) - https://eodashboard.org/cryosphere
 * Economy - https://eodashboard.org/economy
 * Atmospheric Chemistry Experiment (ACE) on SCISAT - https://donnees-data.asc-csa.gc.ca/dataset/02969436-8c0b-4e6e-ad40-781cdb43cf24
 * MOPITT (Measurements of Pollution in the Troposphere) - https://donnees-data.asc-csa.gc.ca/dataset/ef42819f-35bb-49c0-a368-1e61fa876ee6
