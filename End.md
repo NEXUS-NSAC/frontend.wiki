@@ -22,7 +22,6 @@ Each of these metrics tells its own story, but together, they paint a vivid pict
 NEXUS 1.0 isn’t just an app; it’s an **experience** that makes the invisible connections between Earth’s systems visible and understandable. Whether you’re a student, scientist, or just curious about how the world works, NEXUS turns complex science into an engaging journey. Watch as global data slowly unfolds, showing you how one small change like an increase in CO₂—can reshape everything from **sea levels** to **biodiversity**.
 
 NEXUS 1.0 is not only about understanding, it’s about **empowerment**. It equips us with the knowledge to make smarter, more sustainable choices, showing us how interconnected we are with our planet’s future. The more we understand these connections, the more we can take responsibility for our actions and their consequences on Earth’s fragile balance.
-
----  
-🌟 **Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth.** 🌍
+ 
+🌟 **Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth. 🌍
 
