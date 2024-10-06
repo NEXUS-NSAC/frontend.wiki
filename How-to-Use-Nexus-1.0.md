@@ -45,12 +45,10 @@ Once you select a date, the data in the **four categories**—Human Life, Animal
 
 With these tools, you have complete control over how you explore Earth’s vital signs. Navigate between **current data**, **historical trends**, and **future projections** to gain a deeper understanding of our planet’s interconnected systems.
 
-
-
 ***
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b32cb50d-dbe2-419e-b2fd-14fe77f02271" alt="Image 2" width="500"/>
+  <img src="https://github.com/user-attachments/assets/fb732a4f-1ccf-4e14-9d37-29fa63f87d9a" alt="Image 2" width="500"/>
 </p>
 
 
