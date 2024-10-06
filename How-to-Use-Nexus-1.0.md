@@ -104,10 +104,8 @@ Here are the **environmental variables** you can adjust:
   - **Disasters**: Represents the occurrence of natural disasters, like hurricanes or wildfires.
   - **Energy Waste & Sustainable Energy**: Reflects energy consumption and the adoption of sustainable practices.
 
-### 04. ** Understand the Impact**
+### 04. **Understand the Impact**
 On the **left side** of the dashboard, you’ll see a **large percentage** that represents the **overall impact** of the selected environmental factors on the chosen group (such as human life, animal life, etc.).
-
----
 
 ### 05. **Adjust the Sliders**
 - **Slide Controls**:  
