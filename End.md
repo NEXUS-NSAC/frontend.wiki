@@ -1,6 +1,8 @@
 ### 🌍 **Welcome to NEXUS 1.0** – **Where Earth’s Story Unfolds Before Your Eyes**
 
-
+<p align="center">
+  <img src="https://clipart-library.com/image_gallery2/Climate-Change-PNG-Picture.png" alt="Sea Surface Temperature" width="400"/>
+</p>
 
 **NEXUS 1.0** is your gateway to discovering the breathtakingly complex web of life and systems that sustain our planet. This interactive platform unlocks the secrets of Earth’s interconnected spheres—**geosphere, biosphere, hydrosphere, atmosphere,** and **cryosphere**—by drawing from satellite data and global datasets that track our planet’s vital signs.
 
