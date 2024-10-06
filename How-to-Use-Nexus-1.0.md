@@ -21,14 +21,12 @@ The data is divided into four key categories,
 
 - **Aquatic Life**: View the health of aquatic ecosystems and marine life. A high percentage indicates stability and a healthy ecosystem, even as other areas may face challenges.
 
----
 
 #### 2. **Track the Current Month and Year**
 In the **top-right corner** of this section, you’ll see the label **"OCT 2022"** or a similar date. This shows the **current month and year**, giving you an up-to-date snapshot of Earth’s systems.
 
 Use this section to quickly understand the **current state** of **human, animal, agricultural, and aquatic life**, reflected as **percentages** and **descriptions**.
 
----
 
 ### 3. 🔄 **"Earth Then and Future" Section**
 
@@ -38,15 +36,10 @@ In the **"Earth Then and Future"** section, you can explore **historical data** 
 
 Once you select a date, the data in the **four categories**—Human Life, Animal Life, Agriculture, and Aquatic Life—will update, allowing you to compare past conditions with present and future predictions.
 
----
 
 ### 4. **Interactive Simulations: Controlling Timeframes**
 
-- **Simulation Controls**: Use the **dropdown menu** in the top-right corner of the page to switch between **current data** (found in the **"Earth Right Now"** section) and **historical/future data** (found in the **"Earth Then and Future"** section).
-
-By specifying a **year** and **month**, you can see how conditions across Earth’s ecosystems have evolved over time or may change in the future. The system will automatically update the percentages and descriptions to reflect the selected timeframe.
-
----
+- **Simulation Controls**: Use the **dropdown menu** in the top-right corner of the page to switch between **current data** (found in the **"Earth Right Now"** section) and **historical/future data** (found in the **"Earth Then and Future"** section). By specifying a **year** and **month**, you can see how conditions across Earth’s ecosystems have evolved over time or may change in the future. The system will automatically update the percentages and descriptions to reflect the selected timeframe.
 
 With these tools, you have complete control over how you explore Earth’s vital signs. Navigate between **current data**, **historical trends**, and **future projections** to gain a deeper understanding of our planet’s interconnected systems.
 
@@ -55,4 +48,6 @@ With these tools, you have complete control over how you explore Earth’s vital
 ***
 
 ![image](https://github.com/user-attachments/assets/b32cb50d-dbe2-419e-b2fd-14fe77f02271)
+
+
 
