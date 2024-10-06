@@ -1,4 +1,5 @@
 * [Introduction](https://github.com/NEXUS-NSAC/frontend/wiki/Home)
+* [NEXUS 1.0](https://github.com/NEXUS-NSAC/frontend/wiki/NEXUS-1.0)
 * [Earth's Spheres](https://github.com/NEXUS-NSAC/frontend/wiki/Earth's-Spheres)
 * [Atmosphere ‐ Key Criteria](https://github.com/NEXUS-NSAC/frontend/wiki/Atmosphere-%E2%80%90-Key-Criteria)
 > * [Atmospheric Temperature: The Heat of Change](https://github.com/NEXUS-NSAC/frontend/wiki/Atmosphere-%E2%80%90-Key-Criteria#%EF%B8%8F-atmospheric-temperature-the-heat-of-change-)
@@ -28,6 +29,6 @@
 > * [Glacier Mass Balance: The Tipping Scale of Ice](https://github.com/NEXUS-NSAC/frontend/wiki/Cryosphere-%E2%80%90-Key-Criteria#%EF%B8%8F-glacier-mass-balance-the-tipping-scale-of-ice-%EF%B8%8F)
 > * [Snow Cover Duration: The Pulse of Winter](https://github.com/NEXUS-NSAC/frontend/wiki/Cryosphere-%E2%80%90-Key-Criteria#%EF%B8%8F-snow-cover-duration-the-pulse-of-winter-%EF%B8%8F)
 > * [Conclusion](https://github.com/NEXUS-NSAC/frontend/wiki/Cryosphere-%E2%80%90-Key-Criteria#conclusion-)
-* [NEXUS 1.0](https://github.com/NEXUS-NSAC/frontend/wiki/NEXUS-1.0)
+
 * [End](https://github.com/NEXUS-NSAC/frontend/wiki/End)
 * [References](https://github.com/NEXUS-NSAC/frontend/wiki/References)
