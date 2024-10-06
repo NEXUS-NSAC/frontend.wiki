@@ -1,7 +1,3 @@
-# NEXUS 1.0: Interactive Earth Systems Simulator
-
-## Project Overview
-
 ### 🌍 **Welcome to NEXUS 1.0** – **Where Earth’s Story Unfolds Before Your Eyes**
 
 <p align="center">
@@ -20,14 +16,6 @@ We use **four key parameters** to dive into the impacts on **human life, wildlif
 4. **Forest cover** – The lungs of our planet and their vital role in regulating life.
 
 Each of these metrics tells its own story, but together, they paint a vivid picture of Earth’s vulnerabilities and resilience.
-
-### 🌱 **Why NEXUS 1.0 is a Game Changer**  
-
-NEXUS 1.0 isn’t just an app; it’s an **experience** that makes the invisible connections between Earth’s systems visible and understandable. Whether you’re a student, scientist, or just curious about how the world works, NEXUS turns complex science into an engaging journey. Watch as global data slowly unfolds, showing you how one small change like an increase in CO₂—can reshape everything from **sea levels** to **biodiversity**.
-
-NEXUS 1.0 is not only about understanding, it’s about **empowerment**. It equips us with the knowledge to make smarter, more sustainable choices, showing us how interconnected we are with our planet’s future. The more we understand these connections, the more we can take responsibility for our actions and their consequences on Earth’s fragile balance.
- 
-🌟 Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth. 🌍
 
 
 
@@ -153,3 +141,11 @@ Looking ahead, the NEXUS team has ambitious plans to expand and enhance the plat
 7. Virtual Reality Integration: Exploring the possibility of creating immersive VR experiences to visualize environmental data.
 
 The ultimate vision for NEXUS 1.0 is to become a comprehensive, user-friendly tool that bridges the gap between complex environmental data and public understanding. By doing so, it aims to drive informed decision-making at all levels, from individual lifestyle choices to global policy decisions, promoting sustainable practices and a deeper appreciation for our planet's delicate environmental balance.
+
+### 🌱 **Why NEXUS 1.0 is a Game Changer**  
+
+NEXUS 1.0 isn’t just an app; it’s an **experience** that makes the invisible connections between Earth’s systems visible and understandable. Whether you’re a student, scientist, or just curious about how the world works, NEXUS turns complex science into an engaging journey. Watch as global data slowly unfolds, showing you how one small change like an increase in CO₂—can reshape everything from **sea levels** to **biodiversity**.
+
+NEXUS 1.0 is not only about understanding, it’s about **empowerment**. It equips us with the knowledge to make smarter, more sustainable choices, showing us how interconnected we are with our planet’s future. The more we understand these connections, the more we can take responsibility for our actions and their consequences on Earth’s fragile balance.
+ 
+🌟 Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth. 🌍
