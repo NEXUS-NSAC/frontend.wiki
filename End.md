@@ -23,5 +23,5 @@ NEXUS 1.0 isn’t just an app; it’s an **experience** that makes the invisible
 
 NEXUS 1.0 is not only about understanding, it’s about **empowerment**. It equips us with the knowledge to make smarter, more sustainable choices, showing us how interconnected we are with our planet’s future. The more we understand these connections, the more we can take responsibility for our actions and their consequences on Earth’s fragile balance.
  
-🌟 **Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth. 🌍
+🌟 Join the NEXUS experience today. Together, let’s explore, understand, and shape the future of our interconnected Earth. 🌍
 
